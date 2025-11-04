@@ -1,4 +1,4 @@
-const API = "https://todo-backend-epbl.onrender.com/api/todos";
+const API = "https://todo-mern-workshop-server.onrender.com";
 
 export const getTodos = () => fetch(API).then(res => res.json());
 
